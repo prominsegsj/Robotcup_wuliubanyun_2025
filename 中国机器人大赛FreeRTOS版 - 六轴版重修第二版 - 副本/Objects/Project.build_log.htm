@@ -1,0 +1,151 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.39.0.0
+Copyright (C) 2023 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 2802957734@qq.com, 1, LIC=QF82M-XM6KB-VEGHA-15LI4-F48UG-08S7Q
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.39.0.0
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.39.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.16.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\28029\Desktop\工作室\中国机器人大赛\2025年比赛\中心部分\中国机器人大赛FreeRTOS版 - 六轴版重修第二版\Project.uvprojx
+Project File Date:  06/25/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'Target 1'
+compiling main.c...
+User\TaskWork.h(153): warning:  #1295-D: Deprecated declaration Motor_Run - give arg types
+  uint8_t Motor_Run();
+User\TaskWork.h(177): warning:  #1295-D: Deprecated declaration Catch_Color_Order - give arg types
+  void Catch_Color_Order();
+User\main.c(99): warning:  #550-D: variable "xReturn"  was set but never used
+  	BaseType_t xReturn=pdPASS;
+User\main.c(222): warning:  #111-D: statement is unreachable
+  		}break;
+User\main.c(232): error:  #165: too few arguments in function call
+  			Contral_Car(Front,5.00,0,150,150,D_TIM1);	
+User\main.c(233): error:  #165: too few arguments in function call
+  			Contral_Car(Front,3.00,0,150,150,D_TIM1);	
+User\main.c(236): error:  #165: too few arguments in function call
+  			Contral_Servo(1);
+User\main.c(242): error:  #165: too few arguments in function call
+  			Contral_Servo(5);//鏈烘鑷備几鍑哄渾鐜瘑鍒?
+User\main.c(246): error:  #165: too few arguments in function call
+  			Contral_Car(Left,Put_S,0,120,120,D_TIM1); 
+User\main.c(247): error:  #165: too few arguments in function call
+  			Contral_Car(Right,Put_S,0,120,120,D_TIM1); 
+User\main.c(269): error:  #165: too few arguments in function call
+  			Contral_Servo(0);
+User\main.c(270): error:  #165: too few arguments in function call
+  			Contral_Car(Right,1.30,0,150,150,D_TIM1); 
+User\main.c(271): error:  #165: too few arguments in function call
+  			Contral_Car(Front,2.42,0,150,150,D_TIM1);
+User\main.c(273): error:  #165: too few arguments in function call
+  			Contral_Servo(1);			
+User\main.c: 4 warnings, 10 errors
+compiling usart.c...
+User\usart.c(21): warning:  #177-D: variable "a"  was declared but never referenced
+    uint8_t a[4]={0};
+User\usart.c: 1 warning, 0 errors
+compiling TaskWork.c...
+User\TaskWork.h(153): warning:  #1295-D: Deprecated declaration Motor_Run - give arg types
+  uint8_t Motor_Run();
+User\TaskWork.h(177): warning:  #1295-D: Deprecated declaration Catch_Color_Order - give arg types
+  void Catch_Color_Order();
+User\TaskWork.c(500): error:  #165: too few arguments in function call
+  		case Turn_L:Contral_Car(Turn_L,0,3730,0,0,D_TIM1);break;
+User\TaskWork.c(501): error:  #165: too few arguments in function call
+  		case Turn_L1:Contral_Car(Turn_L,0,1700,0,0,D_TIM1);break;
+User\TaskWork.c(502): error:  #165: too few arguments in function call
+  		case Turn_L2:Contral_Car(Turn_L,0,1340,0,0,D_TIM1);break;
+User\TaskWork.c(503): error:  #165: too few arguments in function call
+  		case Turn_L3:Contral_Car(Turn_L,0,1320,0,0,D_TIM1);break;
+User\TaskWork.c(505): error:  #165: too few arguments in function call
+  		case Turn_L4:Contral_Car(Turn_L,0,1240,0,0,D_TIM1);break;
+User\TaskWork.c(506): error:  #165: too few arguments in function call
+  		case Turn_L5:Contral_Car(Turn_L,0,1690,0,0,D_TIM1);break;		
+User\TaskWork.c(508): error:  #165: too few arguments in function call
+  		case Turn_R:Contral_Car(Turn_R,0,2400,0,0,D_TIM1);break;
+User\TaskWork.c(509): error:  #165: too few arguments in function call
+  		case Turn_R1:Contral_Car(Turn_R,0,1100,0,0,D_TIM1);break;
+User\TaskWork.c(510): error:  #165: too few arguments in function call
+  		case Turn_R2:Contral_Car(Turn_R,0,900,0,0,D_TIM1);break;
+User\TaskWork.c(512): error:  #165: too few arguments in function call
+  		case Turn_R4:Contral_Car(Turn_R,0,3730,0,0,D_TIM1);break;
+User\TaskWork.c(513): error:  #165: too few arguments in function call
+  		case Turn_R5:Contral_Car(Turn_R,0,3800,0,0,D_TIM1);break;
+User\TaskWork.c(514): error:  #165: too few arguments in function call
+  		case Turn_R6:Contral_Car(Turn_R,0,3800,0,0,D_TIM1);break;	
+User\TaskWork.c(516): error:  #165: too few arguments in function call
+  		case Turn_R_Adjust:Contral_Car(Turn_R,0,80,0,0,D_TIM1);break;	
+User\TaskWork.c(517): error:  #165: too few arguments in function call
+  		case Turn_R_Adjust_1:Contral_Car(Turn_R,0,80,0,0,D_TIM1);break;	
+User\TaskWork.c(518): error:  #165: too few arguments in function call
+  		case Turn_L_Adjust_1:Contral_Car(Turn_L,0,80,0,0,D_TIM1);break;		
+User\TaskWork.c(520): error:  #165: too few arguments in function call
+  		case DD1:Contral_Car(Turn_L,0,T_angle,0,0,D_TIM1);break;
+User\TaskWork.c(522): error:  #165: too few arguments in function call
+  		case DD2:Contral_Car(Turn_R,0,T_angle,0,0,D_TIM1);break;		
+User\TaskWork.c(524): error:  #165: too few arguments in function call
+  		case Front_0:Contral_Car(Front_0,0,T_angle,140,140,D_TIM1);break;
+User\TaskWork.c(591): error:  #165: too few arguments in function call
+  		Contral_Pi(See_Ring);
+User\TaskWork.c(611): error:  #165: too few arguments in function call
+  			Contral_Car(Front,0.1,0,200,100,D_TIM1);
+User\TaskWork.c(612): error:  #165: too few arguments in function call
+  			Contral_Car(Left,0.09,0,200,100,D_TIM1);
+User\TaskWork.c(632): error:  #165: too few arguments in function call
+  				Contral_Car(Front,Temp_x,0,40,40,D_TIM2);
+User\TaskWork.c(637): error:  #165: too few arguments in function call
+  				Contral_Car(Back,Temp_x,0,40,40,D_TIM2);
+User\TaskWork.c(643): error:  #165: too few arguments in function call
+  				Contral_Car(Left,Temp_y,0,40,40,D_TIM2);
+User\TaskWork.c(648): error:  #165: too few arguments in function call
+  				Contral_Car(Right,Temp_y,0,40,40,D_TIM2);
+User\TaskWork.c(567): warning:  #177-D: variable "B_x"  was declared but never referenced
+  	float B_x=1.211;
+User\TaskWork.c(568): warning:  #177-D: variable "B_y"  was declared but never referenced
+  	float B_y=0.714;
+User\TaskWork.c(690): error:  #165: too few arguments in function call
+  		Contral_Pi(See_Ring);
+User\TaskWork.c(710): error:  #165: too few arguments in function call
+  			Contral_Car(Front,0.1,0,200,100,D_TIM1);
+User\TaskWork.c(711): error:  #165: too few arguments in function call
+  			Contral_Car(Left,0.09,0,200,100,D_TIM1);
+User\TaskWork.c(731): error:  #165: too few arguments in function call
+  				Contral_Car(Front,Temp_x,0,40,40,D_TIM2);
+User\TaskWork.c(736): error:  #165: too few arguments in function call
+  				Contral_Car(Back,Temp_x,0,40,40,D_TIM2);
+User\TaskWork.c: 4 warnings, 30 errors
+".\Objects\Project.axf" - 40 Error(s), 9 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:/keil5/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
